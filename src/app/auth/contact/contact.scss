@@ -1,0 +1,145 @@
+/* ---------- CONTACT BASE ---------- */
+
+.contact {
+    padding: 70px 30px;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.padd-15 {
+    padding: 15px;
+}
+
+/* ---------- TITLES ---------- */
+
+.contact-title {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 35px;
+}
+
+.contact-sub-title {
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+/* ---------- INFO CARDS ---------- */
+
+.contact-info-item {
+    flex: 0 0 25%;
+    max-width: 25%;
+    text-align: center;
+}
+
+.contact-info-item .icon {
+    font-size: 30px;
+    color: #4caf50;
+    margin-bottom: 12px;
+}
+
+.contact-info-item h4 {
+    margin-bottom: 6px;
+}
+
+.contact-info-item p,
+.contact-info-item a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* ---------- FORM WRAPPER ---------- */
+
+.contact-form {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-top: 50px;
+}
+
+/* ---------- FORM ITEMS ---------- */
+
+.form-item {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    width: 100%;
+}
+
+/* ---------- INPUTS ---------- */
+
+.form-control {
+    width: 100%;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    padding: 14px 18px;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 14px;
+}
+
+textarea.form-control {
+    height: 140px;
+    resize: none;
+    border-radius: 18px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #4caf50;
+}
+
+/* ---------- BUTTON ---------- */
+
+.contact-form .btn {
+    margin-top: 10px;
+    background: #4caf50;
+    color: #fff;
+    padding: 12px 34px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* ---------- GRID ---------- */
+
+.col-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+.col-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width:900px) {
+    .contact-info-item {
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-bottom: 25px;
+    }
+}
+
+@media(max-width:600px) {
+
+    .contact-info-item,
+    .col-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}

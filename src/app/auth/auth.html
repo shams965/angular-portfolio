@@ -1,0 +1,25 @@
+
+<div class="main-container" [class.sidebar-open]="isSidebarOpen">
+  <button class="menu-toggle" (click)="toggleSidebar()">
+    ☰
+  </button>
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="logo-icon">S</span>
+      <span class="logo-text">S.T.Alam</span>
+    </div>
+
+    <ul class="menu">
+      <li routerLink="/auth/home" >Home</li>
+      <li routerLink="/auth/about" >About</li>
+      <li routerLink="/auth/solutions" >Solutions</li>
+      <li routerLink="/auth/contact" >Contact</li>
+    </ul>
+  </aside>
+
+  <section class="content">
+    
+    <router-outlet></router-outlet>
+  </section>
+</div>
+
